@@ -1,0 +1,1926 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мої авто на ТО та Контакти РСЦ і ТСЦ | Головний сервісний центр МВС України</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & Roboto -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome for clean official icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        hsc: {
+                            navy: '#0d254c',
+                            navyDark: '#081833',
+                            blue: '#1a56db',
+                            blueHover: '#1444b0',
+                            yellow: '#ffd700',
+                            bg: '#f4f6f9',
+                            border: '#dce3ec',
+                            text: '#1e293b',
+                            muted: '#64748b'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        html.a11y-large {
+            font-size: 115%;
+        }
+        body.a11y-contrast {
+            background-color: #ffffff !important;
+            color: #000000 !important;
+        }
+        body.a11y-contrast .bg-hsc-navy,
+        body.a11y-contrast .bg-hsc-navyDark,
+        body.a11y-contrast .bg-hsc-blue,
+        body.a11y-contrast footer {
+            background-color: #000000 !important;
+            color: #ffffff !important;
+            border-color: #ffffff !important;
+        }
+        body.a11y-contrast .bg-hsc-bg,
+        body.a11y-contrast .bg-slate-50,
+        body.a11y-contrast .bg-blue-50,
+        body.a11y-contrast .bg-white {
+            background-color: #ffffff !important;
+            color: #000000 !important;
+            border: 1px solid #000000 !important;
+        }
+        body.a11y-contrast .text-hsc-muted,
+        body.a11y-contrast .text-slate-500,
+        body.a11y-contrast .text-slate-600,
+        body.a11y-contrast .text-hsc-blue {
+            color: #000000 !important;
+            text-decoration: underline;
+        }
+        body.a11y-contrast .bg-hsc-yellow {
+            background-color: #ffff00 !important;
+            color: #000000 !important;
+        }
+
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f5f9;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8;
+        }
+    </style>
+</head>
+<body class="bg-hsc-bg text-hsc-text font-sans antialiased flex flex-col min-h-screen">
+
+    <!-- Top State Accent Strip -->
+    <div class="w-full h-1.5 bg-gradient-to-r from-hsc-blue via-hsc-blue to-hsc-yellow"></div>
+
+    <!-- Top Utility Bar -->
+    <div class="bg-hsc-navyDark text-white text-xs sm:text-sm border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center gap-3">
+                <span class="inline-flex items-center gap-1.5 text-slate-300">
+                    <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                    Офіційний вебпортал Міністерства внутрішніх справ України
+                </span>
+            </div>
+            <div class="flex items-center gap-3 sm:gap-5">
+                <button id="a11yToggleBtn" type="button" onclick="toggleAccessibility()" class="inline-flex items-center gap-1.5 text-slate-200 hover:text-hsc-yellow transition py-1 px-2 rounded hover:bg-white/10 focus:outline-none focus:ring-2 focus:ring-hsc-yellow" title="Увімкнути або вимкнути режим підвищеної контрастності та збільшеного шрифту">
+                    <i class="fa-solid fa-eye text-hsc-yellow"></i>
+                    <span id="a11yBtnText">Людям з порушеннями зору</span>
+                </button>
+                <span class="hidden sm:inline text-white/20">|</span>
+                <a href="https://hsc.gov.ua" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex items-center gap-1 text-slate-300 hover:text-white transition">
+                    <span>gov.ua</span>
+                    <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Official Header -->
+    <header class="bg-hsc-navy text-white shadow-md sticky top-0 z-30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5 sm:py-4">
+            <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+                <a href="#" onclick="switchTopTab('my-auto-to'); return false;" class="flex items-center gap-3.5 group">
+                    <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-xl bg-white/10 border border-white/20 flex items-center justify-center shrink-0 group-hover:border-hsc-yellow transition">
+                        <svg class="w-8 h-8 sm:w-9 sm:h-9 text-hsc-yellow" viewBox="0 0 100 142" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Логотип Тризуб">
+                            <path d="M50 2C46.8 11 45.2 21 45.2 33.5C45.2 53 41.2 66.5 34.2 76.2L39.5 81.2C45 73.8 48.2 64.2 49.4 51.5H50.6C51.8 64.2 55 73.8 60.5 81.2L65.8 76.2C58.8 66.5 54.8 53 54.8 33.5C54.8 21 53.2 11 50 2Z" fill="currentColor"/>
+                            <rect x="46.2" y="96" width="7.6" height="44" fill="currentColor"/>
+                            <path d="M2 14L11.5 23.5V96H46.2V103.6H3.8V26.7L2 24.9V14Z" fill="currentColor"/>
+                            <path d="M11.5 23.5C15.5 34.5 17.5 47 17.5 60.5C17.5 72.5 22.8 81.5 33.5 85.2C39.8 87.4 44.5 91.2 47.2 96H38.5C36.4 93.4 33.2 91.5 28.8 90.2C20.5 87.8 15 82.8 11.5 75.5V23.5Z" fill="currentColor"/>
+                            <path d="M17.5 64C23.8 64 28.5 68.8 28.5 75C28.5 81.2 23.8 86 17.5 86V79.8C20.4 79.8 22.4 77.8 22.4 75C22.4 72.2 20.4 70.2 17.5 70.2V64Z" fill="currentColor"/>
+                            <path d="M98 14L88.5 23.5V96H53.8V103.6H96.2V26.7L98 24.9V14Z" fill="currentColor"/>
+                            <path d="M88.5 23.5C84.5 34.5 82.5 47 82.5 60.5C82.5 72.5 77.2 81.5 66.5 85.2C60.2 87.4 55.5 91.2 52.8 96H61.5C63.6 93.4 66.8 91.5 71.2 90.2C79.5 87.8 85 82.8 88.5 75.5V23.5Z" fill="currentColor"/>
+                            <path d="M82.5 64C76.2 64 71.5 68.8 71.5 75C71.5 81.2 76.2 86 82.5 86V79.8C79.6 79.8 77.6 77.8 77.6 75C77.6 72.2 79.6 70.2 82.5 70.2V64Z" fill="currentColor"/>
+                            <path d="M31.5 103.6C31.5 121.5 39.2 134.5 50 140C60.8 134.5 68.5 121.5 68.5 103.6H61.2C61.2 117.2 56.2 127.4 50 132.2C43.8 127.4 38.8 117.2 38.8 103.6H31.5Z" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <div class="flex items-center gap-2">
+                            <span class="font-extrabold text-lg sm:text-xl tracking-tight text-white">ГСЦ МВС</span>
+                            <span class="hidden sm:inline-block px-2 py-0.5 text-[11px] font-semibold uppercase tracking-wider bg-hsc-yellow text-hsc-navy rounded">Україна</span>
+                        </div>
+                        <p class="text-xs sm:text-sm text-slate-200 leading-snug max-w-md">
+                            Головний сервісний центр МВС України
+                        </p>
+                    </div>
+                </a>
+
+                <div class="flex flex-wrap items-center justify-between md:justify-end gap-2.5 sm:gap-3.5 pt-2 md:pt-0 border-t md:border-t-0 border-white/10">
+                    <div class="flex items-center gap-2">
+                        <div class="w-9 h-9 rounded-lg bg-white/10 flex items-center justify-center text-hsc-yellow">
+                            <i class="fa-solid fa-phone-volume"></i>
+                        </div>
+                        <div>
+                            <div class="text-[10px] uppercase tracking-wider text-slate-300">Контакт-центр</div>
+                            <div class="flex items-center gap-1.5">
+                                <a href="tel:+380442901988" class="font-bold text-sm sm:text-base text-white hover:text-hsc-yellow transition">(044) 290-19-88</a>
+                                <button type="button" onclick="copyToClipboard('(044) 290-19-88', 'Телефон Контакт-центру скопійовано')" class="text-slate-300 hover:text-white p-1 rounded" title="Скопіювати номер">
+                                    <i class="fa-regular fa-copy text-xs"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button type="button" onclick="openQrShareModal()" class="inline-flex items-center gap-1.5 bg-hsc-yellow hover:bg-amber-300 text-hsc-navy font-bold text-xs sm:text-sm px-3 py-2.5 rounded-lg shadow-sm transition" title="Сформувати QR-код з даними авто та посиланням на сайт">
+                        <i class="fa-solid fa-qrcode"></i>
+                        <span>QR-код</span>
+                    </button>
+
+                    <button type="button" onclick="openEQueueModal('Загальний запис до сервісного центру МВС')" class="inline-flex items-center gap-1.5 bg-hsc-blue hover:bg-hsc-blueHover text-white font-semibold text-xs sm:text-sm px-3.5 py-2.5 rounded-lg shadow-sm border border-blue-400/30 transition">
+                        <i class="fa-regular fa-calendar-check text-hsc-yellow"></i>
+                        <span>Е-Запис</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Top Navigation Tabs -->
+        <nav class="bg-white text-hsc-text border-t border-hsc-border shadow-2xs" aria-label="Основна навігація">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center gap-1 overflow-x-auto">
+                <button id="tab-my-auto-to" type="button" onclick="switchTopTab('my-auto-to')" class="top-nav-tab px-4 py-3 text-xs sm:text-sm whitespace-nowrap inline-flex items-center gap-2 font-semibold bg-blue-50 text-hsc-blue border-b-2 border-hsc-blue transition">
+                    <i class="fa-solid fa-car-side"></i>
+                    <span>Мої авто на ТО</span>
+                    <span id="myAutoCountBadge" class="px-1.5 py-0.5 rounded-full bg-hsc-navy text-hsc-yellow text-[10px] font-extrabold">0</span>
+                </button>
+                <button id="tab-rsc-tsc" type="button" onclick="switchTopTab('rsc-tsc')" class="top-nav-tab px-4 py-3 text-xs sm:text-sm whitespace-nowrap inline-flex items-center gap-2 font-medium text-hsc-muted transition">
+                    <i class="fa-solid fa-building-columns"></i>
+                    <span>Контакти РСЦ та ТСЦ</span>
+                </button>
+                <button id="tab-gsc" type="button" onclick="switchTopTab('gsc')" class="top-nav-tab px-4 py-3 text-xs sm:text-sm whitespace-nowrap inline-flex items-center gap-2 font-medium text-hsc-muted transition">
+                    <i class="fa-solid fa-landmark"></i>
+                    <span>Контакти ГСЦ</span>
+                </button>
+                <button id="tab-schedule" type="button" onclick="switchTopTab('schedule')" class="top-nav-tab px-4 py-3 text-xs sm:text-sm whitespace-nowrap inline-flex items-center gap-2 font-medium text-hsc-muted transition">
+                    <i class="fa-regular fa-clock"></i>
+                    <span>Розпорядок роботи</span>
+                </button>
+                <button id="tab-appeal" type="button" onclick="switchTopTab('appeal')" class="top-nav-tab px-4 py-3 text-xs sm:text-sm whitespace-nowrap inline-flex items-center gap-2 font-medium text-hsc-muted transition">
+                    <i class="fa-regular fa-envelope-open"></i>
+                    <span>Електронне звернення</span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-grow max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6">
+        <nav aria-label="Хлібні крихти" class="text-xs text-hsc-muted flex items-center gap-2">
+            <a href="#" onclick="switchTopTab('my-auto-to'); return false;" class="hover:text-hsc-blue font-medium">Головна</a>
+            <span>/</span>
+            <span id="breadcrumbSection" class="text-hsc-muted">Технічний огляд</span>
+            <span>/</span>
+            <span id="breadcrumbCurrent" class="text-hsc-navy font-semibold">Мої авто на ТО</span>
+        </nav>
+
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+            <div>
+                <h1 id="pageMainHeading" class="text-2xl sm:text-3xl font-extrabold text-hsc-navy tracking-tight">Мої авто на ТО</h1>
+                <p id="pageMainSubtitle" class="text-xs sm:text-sm text-hsc-muted mt-1">
+                    Додавайте транспортні засоби на обов’язковий технічний огляд, зберігайте фото, протоколи, сертифікати та діліться даними через QR-код.
+                </p>
+            </div>
+            <div id="directoryHeaderControls" class="hidden items-center gap-2">
+                <span id="resultsCountBadge" class="px-3 py-1.5 rounded-lg bg-white border border-hsc-border text-xs font-bold text-hsc-navy">Знайдено: 0 ТСЦ</span>
+                <div class="inline-flex rounded-lg bg-slate-200/70 p-0.5">
+                    <button id="viewTableBtn" type="button" onclick="setViewMode('table')" class="px-2.5 py-1.5 rounded-md text-xs font-semibold bg-white text-hsc-navy shadow-sm flex items-center gap-1.5 transition">
+                        <i class="fa-solid fa-table-list"></i>
+                        <span>Таблиця</span>
+                    </button>
+                    <button id="viewCardsBtn" type="button" onclick="setViewMode('cards')" class="px-2.5 py-1.5 rounded-md text-xs font-semibold text-hsc-muted hover:text-hsc-navy flex items-center gap-1.5 transition">
+                        <i class="fa-solid fa-grip"></i>
+                        <span>Картки</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- TAB 1: MY AUTOS ON TO -->
+        <section id="section-my-auto-to" class="tab-section space-y-5">
+            <div class="bg-white rounded-xl border border-hsc-border p-4 sm:p-5 shadow-sm flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+                <div class="space-y-1">
+                    <div class="flex flex-wrap items-center gap-2">
+                        <h2 class="text-base sm:text-lg font-extrabold text-hsc-navy">Реєстр транспортних засобів на технічний огляд (ОТК)</h2>
+                        <span class="px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 text-[11px] font-bold">Збереження в браузері + QR-код</span>
+                    </div>
+                    <p class="text-xs text-hsc-muted">
+                        Додайте авто для проходження ТО, прикріпіть фото та сертифікат, збережіть резервну копію у файл JSON або сформуйте QR-код для відкриття на іншому пристрої.
+                    </p>
+                </div>
+                <div class="flex flex-wrap items-center gap-2 shrink-0">
+                    <button type="button" onclick="openAddCarModal()" class="px-4 py-2.5 rounded-lg bg-hsc-blue hover:bg-hsc-blueHover text-white text-xs sm:text-sm font-bold inline-flex items-center gap-2 shadow-xs transition">
+                        <i class="fa-solid fa-plus text-hsc-yellow"></i>
+                        <span>Додати авто на ТО</span>
+                    </button>
+                    <button type="button" onclick="openQrShareModal()" class="px-3.5 py-2.5 rounded-lg bg-hsc-navy hover:bg-hsc-navyDark text-white text-xs sm:text-sm font-bold inline-flex items-center gap-1.5 transition">
+                        <i class="fa-solid fa-qrcode text-hsc-yellow"></i>
+                        <span>QR-код</span>
+                    </button>
+                    <button type="button" onclick="exportCarsJson()" class="px-3.5 py-2.5 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-xs sm:text-sm font-bold inline-flex items-center gap-1.5 transition">
+                        <i class="fa-solid fa-file-export"></i>
+                        <span>Зберегти базу (JSON)</span>
+                    </button>
+                    <button type="button" onclick="triggerImportCarsJson()" class="px-3.5 py-2.5 rounded-lg border border-hsc-border bg-slate-50 hover:bg-slate-100 text-hsc-navy text-xs sm:text-sm font-bold inline-flex items-center gap-1.5 transition">
+                        <i class="fa-solid fa-file-import text-hsc-blue"></i>
+                        <span>Завантажити базу</span>
+                    </button>
+                    <input id="importCarsJsonInput" type="file" accept=".json,application/json" onchange="handleImportCarsJson(event)" class="hidden">
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5">
+                <div class="bg-white rounded-xl border border-hsc-border p-4 shadow-sm flex items-center justify-between">
+                    <div>
+                        <div class="text-[11px] font-bold uppercase tracking-wider text-hsc-muted">Усього авто в списку</div>
+                        <div id="statTotalCars" class="text-2xl font-extrabold text-hsc-navy mt-0.5">0</div>
+                    </div>
+                    <div class="w-10 h-10 rounded-lg bg-blue-50 text-hsc-blue flex items-center justify-center text-lg">
+                        <i class="fa-solid fa-car"></i>
+                    </div>
+                </div>
+                <div class="bg-white rounded-xl border border-hsc-border p-4 shadow-sm flex items-center justify-between">
+                    <div>
+                        <div class="text-[11px] font-bold uppercase tracking-wider text-hsc-muted">ТО пройдено / Сертифікат</div>
+                        <div id="statPassedCars" class="text-2xl font-extrabold text-emerald-700 mt-0.5">0</div>
+                    </div>
+                    <div class="w-10 h-10 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center text-lg">
+                        <i class="fa-solid fa-circle-check"></i>
+                    </div>
+                </div>
+                <div class="bg-white rounded-xl border border-hsc-border p-4 shadow-sm flex items-center justify-between">
+                    <div>
+                        <div class="text-[11px] font-bold uppercase tracking-wider text-hsc-muted">Очікують проходження ТО</div>
+                        <div id="statPendingCars" class="text-2xl font-extrabold text-amber-600 mt-0.5">0</div>
+                    </div>
+                    <div class="w-10 h-10 rounded-lg bg-amber-50 text-amber-600 flex items-center justify-center text-lg">
+                        <i class="fa-solid fa-clock"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div id="myCarsListContainer" class="space-y-4"></div>
+        </section>
+
+        <!-- TAB 2: RSC & TSC -->
+        <section id="section-rsc-tsc" class="tab-section hidden space-y-5">
+            <div class="bg-white rounded-xl border border-hsc-border p-4 sm:p-5 shadow-sm space-y-4">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-3.5 items-end">
+                    <div class="lg:col-span-5">
+                        <label for="regionSelect" class="block text-xs font-bold uppercase tracking-wider text-hsc-navy mb-1.5">Регіон України</label>
+                        <select id="regionSelect" onchange="handleRegionChange(this.value)" class="w-full rounded-lg border border-hsc-border px-3 py-2.5 text-sm bg-white font-medium text-hsc-navy focus:outline-none focus:ring-2 focus:ring-hsc-blue"></select>
+                    </div>
+                    <div class="lg:col-span-5">
+                        <label for="searchInput" class="block text-xs font-bold uppercase tracking-wider text-hsc-navy mb-1.5">Пошук за містом, вулицею або № ТСЦ / ОТК</label>
+                        <div class="relative">
+                            <input type="text" id="searchInput" oninput="applyFilters()" placeholder="Наприклад: 8041, 5144, Глушка, Перемоги, Одеса..." class="w-full rounded-lg border border-hsc-border pl-9 pr-9 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-hsc-blue">
+                            <i class="fa-solid fa-magnifying-glass absolute left-3 top-3 text-slate-400 text-sm"></i>
+                            <button id="clearSearchBtn" type="button" onclick="clearSearch()" class="hidden absolute right-2.5 top-2.5 text-slate-400 hover:text-hsc-navy p-0.5" title="Очистити пошук">
+                                <i class="fa-solid fa-xmark"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="lg:col-span-2">
+                        <button type="button" onclick="resetAllFilters()" class="w-full py-2.5 px-3 rounded-lg border border-hsc-border bg-slate-50 hover:bg-slate-100 text-xs font-bold text-hsc-navy transition">
+                            Скинути фільтри
+                        </button>
+                    </div>
+                </div>
+
+                <div class="pt-3 border-t border-hsc-border/70">
+                    <div id="regionPillsContainer" class="flex flex-wrap gap-1.5"></div>
+                </div>
+
+                <div class="pt-3 border-t border-hsc-border/70 flex flex-wrap items-center gap-x-5 gap-y-2">
+                    <span class="text-[11px] font-bold uppercase tracking-wider text-hsc-muted">Послуги підрозділу:</span>
+                    <label class="inline-flex items-center gap-1.5 text-xs font-medium cursor-pointer">
+                        <input type="checkbox" value="Обов'язковий технічний контроль (ОТК)" onchange="applyFilters()" class="service-checkbox rounded text-hsc-blue focus:ring-hsc-blue">
+                        <span>Обов'язковий технічний контроль (ОТК)</span>
+                    </label>
+                    <label class="inline-flex items-center gap-1.5 text-xs font-medium cursor-pointer">
+                        <input type="checkbox" value="Прийом іспитів" onchange="applyFilters()" class="service-checkbox rounded text-hsc-blue focus:ring-hsc-blue">
+                        <span>Прийом іспитів</span>
+                    </label>
+                    <label class="inline-flex items-center gap-1.5 text-xs font-medium cursor-pointer">
+                        <input type="checkbox" value="Реєстрація ТЗ" onchange="applyFilters()" class="service-checkbox rounded text-hsc-blue focus:ring-hsc-blue">
+                        <span>Реєстрація ТЗ</span>
+                    </label>
+                    <label class="inline-flex items-center gap-1.5 text-xs font-medium cursor-pointer">
+                        <input type="checkbox" value="Обмін посвідчення водія" onchange="applyFilters()" class="service-checkbox rounded text-hsc-blue focus:ring-hsc-blue">
+                        <span>Обмін посвідчення водія</span>
+                    </label>
+                    <label class="inline-flex items-center gap-1.5 text-xs font-medium cursor-pointer">
+                        <input type="checkbox" value="Міжнародне ПВ" onchange="applyFilters()" class="service-checkbox rounded text-hsc-blue focus:ring-hsc-blue">
+                        <span>Міжнародне ПВ</span>
+                    </label>
+                </div>
+            </div>
+
+            <div id="rscContainer"></div>
+            <div id="tscDirectoryContainer"></div>
+        </section>
+
+        <!-- TAB 3: GSC -->
+        <section id="section-gsc" class="tab-section hidden">
+            <div class="bg-white rounded-xl border border-hsc-border p-6 shadow-sm space-y-3 text-xs sm:text-sm">
+                <h2 class="text-lg font-extrabold text-hsc-navy">Головний сервісний центр МВС України</h2>
+                <p><strong>Адреса:</strong> 04107, м. Київ, вул. Лук’янівська, 62</p>
+                <p><strong>Контакт-центр:</strong> <a href="tel:+380442901988" class="font-bold text-hsc-blue">(044) 290-19-88</a></p>
+                <p><strong>Електронна пошта:</strong> info@hsc.gov.ua</p>
+            </div>
+        </section>
+
+        <!-- TAB 4: SCHEDULE -->
+        <section id="section-schedule" class="tab-section hidden">
+            <div class="bg-white rounded-xl border border-hsc-border p-6 shadow-sm space-y-3 text-xs sm:text-sm">
+                <h2 class="text-lg font-extrabold text-hsc-navy">Розпорядок роботи підрозділів</h2>
+                <p><strong>Територіальні сервісні центри МВС:</strong> Вт–Пт: 08:00–17:00, Сб: 08:00–15:45 (Нд–Пн: вихідні, без обідньої перерви).</p>
+                <p><strong>Регіональні сервісні центри МВС:</strong> Пн–Чт: 09:00–18:00, Пт: 09:00–16:45 (обідня перерва: 13:00–13:45).</p>
+            </div>
+        </section>
+
+        <!-- TAB 5: APPEAL -->
+        <section id="section-appeal" class="tab-section hidden">
+            <div class="bg-white rounded-xl border border-hsc-border p-6 shadow-sm max-w-2xl">
+                <h2 class="text-lg font-extrabold text-hsc-navy mb-4">Подати електронне звернення</h2>
+                <form onsubmit="submitOfficialAppeal(event)" class="space-y-3.5 text-sm">
+                    <input type="text" required placeholder="ПІБ заявника *" class="w-full rounded-lg border border-hsc-border px-3 py-2">
+                    <input type="email" required placeholder="Електронна пошта *" class="w-full rounded-lg border border-hsc-border px-3 py-2">
+                    <textarea rows="4" required placeholder="Текст звернення *" class="w-full rounded-lg border border-hsc-border px-3 py-2"></textarea>
+                    <button type="submit" class="px-5 py-2.5 rounded-lg bg-hsc-blue hover:bg-hsc-blueHover text-white text-xs font-bold">Надіслати звернення</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-hsc-navy text-white border-t border-white/10 mt-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs text-slate-300">
+            <div>© Головний сервісний центр МВС України. Усі права захищено.</div>
+            <div class="text-slate-300">
+                Портал: <a id="footerSiteLink" href="https://hssscgoovuaua-crypto.github.io/hsc-auto-ua-techniq/" target="_blank" rel="noopener noreferrer" class="text-hsc-yellow hover:underline font-semibold">https://hssscgoovuaua-crypto.github.io/hsc-auto-ua-techniq/</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal: Add / Edit Car for TO -->
+    <div id="addCarModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-900/60 backdrop-blur-xs" role="dialog" aria-modal="true">
+        <div class="bg-white rounded-2xl border border-hsc-border max-w-2xl w-full shadow-2xl overflow-hidden flex flex-col max-h-[92vh]">
+            <div class="bg-hsc-navy text-white px-6 py-4 flex items-center justify-between shrink-0">
+                <div class="flex items-center gap-2.5">
+                    <i class="fa-solid fa-car-side text-hsc-yellow"></i>
+                    <h3 id="addCarModalTitle" class="font-bold text-base">Додати авто на технічний огляд (ТО)</h3>
+                </div>
+                <button type="button" onclick="closeModal('addCarModal')" class="text-slate-300 hover:text-white p-1">
+                    <i class="fa-solid fa-xmark text-lg"></i>
+                </button>
+            </div>
+
+            <form id="carToForm" onsubmit="saveCarToList(event)" class="p-6 overflow-y-auto space-y-4 text-sm">
+                <input type="hidden" id="carEditId">
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                        <label for="carMakeModel" class="block text-xs font-bold text-hsc-navy mb-1">Марка та модель авто *</label>
+                        <input id="carMakeModel" type="text" required placeholder="Наприклад: LINCOLN MKC або Toyota Corolla" class="w-full rounded-lg border border-hsc-border px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-hsc-blue">
+                    </div>
+                    <div>
+                        <label for="carPlate" class="block text-xs font-bold text-hsc-navy mb-1">Державний номерний знак *</label>
+                        <input id="carPlate" type="text" required placeholder="Наприклад: КА 1234 АІ" class="w-full rounded-lg border border-hsc-border px-3 py-2 text-sm uppercase focus:outline-none focus:ring-2 focus:ring-hsc-blue">
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                    <div>
+                        <label for="carYear" class="block text-xs font-bold text-hsc-navy mb-1">Рік випуску *</label>
+                        <input id="carYear" type="number" min="1950" max="2030" required placeholder="2018" class="w-full rounded-lg border border-hsc-border px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-hsc-blue">
+                    </div>
+                    <div class="sm:col-span-2">
+                        <label for="carVin" class="block text-xs font-bold text-hsc-navy mb-1">VIN-код транспортного засобу *</label>
+                        <input id="carVin" type="text" required maxlength="25" placeholder="Наприклад: 5LMCJ1C99HUL50976" class="w-full rounded-lg border border-hsc-border px-3 py-2 text-sm uppercase font-mono focus:outline-none focus:ring-2 focus:ring-hsc-blue">
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                        <label for="carToDate" class="block text-xs font-bold text-hsc-navy mb-1">Дата проходження / запису на ТО *</label>
+                        <input id="carToDate" type="date" min="2026-08-18" value="2026-08-18" required class="w-full rounded-lg border border-hsc-border px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-hsc-blue">
+                    </div>
+                    <div>
+                        <label for="carMileage" class="block text-xs font-bold text-hsc-navy mb-1">Пробіг (км)</label>
+                        <input id="carMileage" type="number" min="0" placeholder="145000" class="w-full rounded-lg border border-hsc-border px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-hsc-blue">
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                        <label for="carToStatus" class="block text-xs font-bold text-hsc-navy mb-1">Результат / статус проходження ТО *</label>
+                        <select id="carToStatus" required class="w-full rounded-lg border border-hsc-border px-3 py-2 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-hsc-blue">
+                            <option value="ТО пройдено">ТО пройдено (Справний / Допущено)</option>
+                            <option value="Заплановано ТО">Заплановано ТО</option>
+                            <option value="Потребує усунення зауважень">Потребує усунення зауважень</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="carCertNumber" class="block text-xs font-bold text-hsc-navy mb-1">Номер сертифіката / протоколу ОТК</label>
+                        <input id="carCertNumber" type="text" placeholder="Наприклад: 01268-01062-26" class="w-full rounded-lg border border-hsc-border px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-hsc-blue">
+                    </div>
+                </div>
+
+                <div>
+                    <label for="carTscUnit" class="block text-xs font-bold text-hsc-navy mb-1">Підрозділ ТСЦ МВС / акредитований пункт ОТК *</label>
+                    <select id="carTscUnit" required class="w-full rounded-lg border border-hsc-border px-3 py-2 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-hsc-blue"></select>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-1">
+                    <div class="bg-slate-50 border border-hsc-border rounded-xl p-3 space-y-2">
+                        <label for="carPhotoInput" class="block text-xs font-bold text-hsc-navy">Фото автомобіля</label>
+                        <input id="carPhotoInput" type="file" accept="image/*" onchange="handleCarPhotoUpload(event)" class="block w-full text-xs text-slate-600 file:mr-2 file:py-1.5 file:px-3 file:rounded-lg file:border-0 file:text-xs file:font-bold file:bg-hsc-blue file:text-white hover:file:bg-hsc-blueHover">
+                        <div id="carPhotoPreviewWrap" class="hidden pt-1">
+                            <img id="carPhotoPreviewImg" src="" alt="Прев'ю авто" class="h-24 w-full object-cover rounded-lg border border-hsc-border">
+                            <button type="button" onclick="clearCarPhotoPreview()" class="mt-1.5 text-[11px] text-rose-600 font-semibold hover:underline">Видалити фото</button>
+                        </div>
+                    </div>
+
+                    <div class="bg-slate-50 border border-hsc-border rounded-xl p-3 space-y-2">
+                        <label for="carCertInput" class="block text-xs font-bold text-hsc-navy">Файл / фото сертифіката ОТК</label>
+                        <input id="carCertInput" type="file" accept="image/*,application/pdf" onchange="handleCarCertUpload(event)" class="block w-full text-xs text-slate-600 file:mr-2 file:py-1.5 file:px-3 file:rounded-lg file:border-0 file:text-xs file:font-bold file:bg-hsc-navy file:text-white hover:file:bg-hsc-navyDark">
+                        <div id="carCertPreviewWrap" class="hidden pt-1 text-xs">
+                            <div id="carCertFileName" class="font-semibold text-hsc-navy truncate"></div>
+                            <button type="button" onclick="clearCarCertPreview()" class="mt-1 text-[11px] text-rose-600 font-semibold hover:underline">Видалити файл сертифіката</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <label for="carNotes" class="block text-xs font-bold text-hsc-navy mb-1">Примітки або результати діагностики</label>
+                    <textarea id="carNotes" rows="2" placeholder="Наприклад: гальмівна система, CO/CH, оптика, лабораторія..." class="w-full rounded-lg border border-hsc-border px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-hsc-blue"></textarea>
+                </div>
+
+                <div class="pt-3 border-t border-hsc-border flex justify-end gap-2">
+                    <button type="button" onclick="closeModal('addCarModal')" class="px-4 py-2 rounded-lg border border-hsc-border text-sm font-semibold text-hsc-muted hover:text-hsc-navy">Закрити</button>
+                    <button type="submit" class="px-5 py-2 rounded-lg bg-hsc-blue hover:bg-hsc-blueHover text-white text-sm font-bold inline-flex items-center gap-1.5">
+                        <i class="fa-solid fa-check"></i>
+                        <span>Зберегти авто на ТО</span>
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Modal: Certificate View -->
+    <div id="certViewModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-900/60 backdrop-blur-xs" role="dialog" aria-modal="true">
+        <div class="bg-white rounded-2xl border border-hsc-border max-w-xl w-full shadow-2xl overflow-hidden flex flex-col max-h-[90vh]">
+            <div class="bg-hsc-navy text-white px-6 py-4 flex items-center justify-between shrink-0">
+                <div class="flex items-center gap-2">
+                    <i class="fa-solid fa-award text-hsc-yellow"></i>
+                    <h3 id="certModalTitle" class="font-bold text-base">Сертифікат проходження ТО</h3>
+                </div>
+                <button type="button" onclick="closeModal('certViewModal')" class="text-slate-300 hover:text-white p-1">
+                    <i class="fa-solid fa-xmark text-lg"></i>
+                </button>
+            </div>
+            <div id="certModalBody" class="p-6 overflow-y-auto space-y-4 text-sm"></div>
+            <div class="bg-slate-50 px-6 py-3.5 border-t border-hsc-border flex items-center justify-end shrink-0">
+                <button type="button" onclick="closeModal('certViewModal')" class="px-4 py-2 rounded-lg bg-hsc-navy text-white text-xs font-bold">Закрити</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal: QR Code & Share Link -->
+    <div id="qrShareModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-900/60 backdrop-blur-xs" role="dialog" aria-modal="true">
+        <div class="bg-white rounded-2xl border border-hsc-border max-w-lg w-full shadow-2xl overflow-hidden flex flex-col max-h-[92vh]">
+            <div class="bg-hsc-navy text-white px-6 py-4 flex items-center justify-between shrink-0">
+                <div class="flex items-center gap-2">
+                    <i class="fa-solid fa-qrcode text-hsc-yellow"></i>
+                    <h3 class="font-bold text-base">QR-код та посилання з даними авто</h3>
+                </div>
+                <button type="button" onclick="closeModal('qrShareModal')" class="text-slate-300 hover:text-white p-1">
+                    <i class="fa-solid fa-xmark text-lg"></i>
+                </button>
+            </div>
+            <div class="p-6 overflow-y-auto space-y-4 text-xs sm:text-sm">
+                <div>
+                    <label for="qrBaseUrlInput" class="block text-xs font-bold text-hsc-navy mb-1">Адреса сайту (GitHub Pages)</label>
+                    <input id="qrBaseUrlInput" type="url" oninput="refreshQrCodePreview()" class="w-full rounded-lg border border-hsc-border px-3 py-2 text-xs font-mono focus:outline-none focus:ring-2 focus:ring-hsc-blue">
+                </div>
+
+                <div class="flex flex-col items-center justify-center bg-slate-50 border border-hsc-border rounded-xl p-4 space-y-2.5">
+                    <img id="qrCodeImage" src="" alt="QR-код для відкриття авто на ТО" class="w-52 h-52 bg-white p-2 rounded-lg border border-hsc-border shadow-xs">
+                    <div id="qrStatusText" class="text-xs text-center text-hsc-muted"></div>
+                </div>
+
+                <div>
+                    <label for="qrShareUrlOutput" class="block text-xs font-bold text-hsc-navy mb-1">Посилання для відкриття на іншому пристрої</label>
+                    <div class="flex gap-2">
+                        <input id="qrShareUrlOutput" type="text" readonly class="flex-1 rounded-lg border border-hsc-border bg-slate-50 px-3 py-2 text-xs font-mono text-hsc-navy">
+                        <button type="button" onclick="copyQrShareUrl()" class="px-3.5 py-2 rounded-lg bg-hsc-blue hover:bg-hsc-blueHover text-white text-xs font-bold shrink-0">
+                            Копіювати
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-slate-50 px-6 py-3.5 border-t border-hsc-border flex justify-end shrink-0">
+                <button type="button" onclick="closeModal('qrShareModal')" class="px-4 py-2 rounded-lg bg-hsc-navy text-white text-xs font-bold">Закрити</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- TSC Detail Modal -->
+    <div id="tscDetailModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-900/60 backdrop-blur-xs" role="dialog" aria-modal="true">
+        <div class="bg-white rounded-2xl border border-hsc-border max-w-2xl w-full shadow-2xl overflow-hidden flex flex-col max-h-[90vh]">
+            <div class="bg-hsc-navy text-white px-6 py-4 flex items-center justify-between shrink-0">
+                <div class="flex items-center gap-2.5">
+                    <span id="modalTscBadge" class="px-2.5 py-1 rounded bg-hsc-yellow text-hsc-navy font-extrabold text-xs">ТСЦ №</span>
+                    <h3 id="modalTscTitle" class="font-bold text-base">Територіальний сервісний центр МВС</h3>
+                </div>
+                <button type="button" onclick="closeModal('tscDetailModal')" class="text-slate-300 hover:text-white p-1">
+                    <i class="fa-solid fa-xmark text-lg"></i>
+                </button>
+            </div>
+            <div id="modalTscBody" class="p-6 overflow-y-auto space-y-4 text-sm"></div>
+            <div class="bg-slate-50 px-6 py-3.5 border-t border-hsc-border flex flex-wrap items-center justify-end gap-2 shrink-0">
+                <button id="modalEQueueBtn" type="button" class="px-4 py-2 rounded-lg bg-hsc-blue hover:bg-hsc-blueHover text-white text-xs font-bold">Е-Запис</button>
+                <button type="button" onclick="closeModal('tscDetailModal')" class="px-4 py-2 rounded-lg bg-hsc-navy text-white text-xs font-bold">Закрити</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- E-Queue Quick Booking Modal -->
+    <div id="eQueueModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-900/60 backdrop-blur-xs" role="dialog" aria-modal="true">
+        <div class="bg-white rounded-2xl border border-hsc-border max-w-md w-full shadow-2xl overflow-hidden">
+            <div class="bg-hsc-navy text-white px-6 py-4 flex items-center justify-between">
+                <div class="flex items-center gap-2">
+                    <i class="fa-regular fa-calendar-check text-hsc-yellow"></i>
+                    <h3 class="font-bold text-base">Е-Запис до сервісного центру МВС</h3>
+                </div>
+                <button type="button" onclick="closeModal('eQueueModal')" class="text-slate-300 hover:text-white p-1">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+            <form onsubmit="submitEQueueBooking(event)" class="p-6 space-y-4">
+                <div class="bg-blue-50 border border-blue-200 rounded-lg p-3 text-xs text-hsc-navy">
+                    <span class="font-bold">Обраний підрозділ:</span>
+                    <div id="eQueueSelectedUnit" class="mt-0.5 font-semibold text-hsc-blue">ТСЦ МВС № 8041</div>
+                </div>
+                <div>
+                    <label class="block text-xs font-bold text-hsc-navy mb-1">Оберіть послугу *</label>
+                    <select class="w-full rounded-lg border border-hsc-border px-3 py-2 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-hsc-blue">
+                        <option>Обов’язковий технічний контроль (ОТК)</option>
+                        <option>Обмін / видача посвідчення водія</option>
+                        <option>Реєстрація / перереєстрація транспортного засобу</option>
+                        <option>Складання теоретичного іспиту</option>
+                        <option>Складання практичного іспиту</option>
+                        <option>Видача міжнародного посвідчення водія</option>
+                    </select>
+                </div>
+                <div class="grid grid-cols-2 gap-3">
+                    <div>
+                        <label class="block text-xs font-bold text-hsc-navy mb-1">Бажана дата *</label>
+                        <input type="date" min="2026-08-18" value="2026-08-18" required class="w-full rounded-lg border border-hsc-border px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-hsc-blue">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-hsc-navy mb-1">Час візиту *</label>
+                        <select class="w-full rounded-lg border border-hsc-border px-3 py-2 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-hsc-blue">
+                            <option>09:00</option>
+                            <option>10:30</option>
+                            <option>12:00</option>
+                            <option>14:15</option>
+                            <option>15:30</option>
+                        </select>
+                    </div>
+                </div>
+                <div>
+                    <label class="block text-xs font-bold text-hsc-navy mb-1">Номер телефону (для SMS-талону) *</label>
+                    <input type="tel" required placeholder="+38 (0__) ___-__-__" class="w-full rounded-lg border border-hsc-border px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-hsc-blue">
+                </div>
+                <div class="pt-2 flex justify-end gap-2">
+                    <button type="button" onclick="closeModal('eQueueModal')" class="px-4 py-2 rounded-lg border border-hsc-border text-sm font-semibold text-hsc-muted hover:text-hsc-navy">Скасувати</button>
+                    <button type="submit" class="px-5 py-2 rounded-lg bg-hsc-blue hover:bg-hsc-blueHover text-white text-sm font-semibold">Отримати талон</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Non-intrusive Toast Notification -->
+    <div id="toastContainer" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2 pointer-events-none"></div>
+
+    <script>
+        const DEFAULT_PORTAL_URL = 'https://hssscgoovuaua-crypto.github.io/hsc-auto-ua-techniq/';
+        const CARS_STORAGE_KEY = 'hsc_my_autos_to_v1';
+        const MIN_TO_DATE = '2026-08-18';
+
+        const REGIONS_DATA = [
+            {
+                id: 'kyiv-city',
+                name: 'м. Київ',
+                shortName: 'м. Київ',
+                rsc: {
+                    fullName: 'Регіональний сервісний центр ГСЦ МВС у м. Києві',
+                    address: '01011, м. Київ, вул. Арсенальна, 9/11',
+                    infoPhone: '(044) 374-10-44',
+                    receptionPhone: '(044) 374-10-41',
+                    chancelleryPhone: '(044) 374-10-42',
+                    email: 'info_kyiv@hsc.gov.ua',
+                    website: 'https://kyiv.hsc.gov.ua',
+                    hours: 'Пн–Чт: 09:00–18:00, Пт: 09:00–16:45 (обід: 13:00–13:45)'
+                }
+            },
+            {
+                id: 'odesa',
+                name: 'Одеська область',
+                shortName: 'Одеська обл.',
+                rsc: {
+                    fullName: 'Регіональний сервісний центр ГСЦ МВС в Одеській області',
+                    address: '65114, м. Одеса, вул. Інглезі, 15-А',
+                    infoPhone: '(048) 753-11-40',
+                    receptionPhone: '(048) 753-11-41',
+                    chancelleryPhone: '(048) 753-11-42',
+                    email: 'info_od@hsc.gov.ua',
+                    website: 'https://od.hsc.gov.ua',
+                    hours: 'Пн–Чт: 09:00–18:00, Пт: 09:00–16:45 (обід: 13:00–13:45)'
+                }
+            },
+            {
+                id: 'lviv',
+                name: 'Львівська область',
+                shortName: 'Львівська обл.',
+                rsc: {
+                    fullName: 'Регіональний сервісний центр ГСЦ МВС у Львівській області',
+                    address: '79040, м. Львів, вул. Данила Апостола, 11',
+                    infoPhone: '(032) 258-60-10',
+                    receptionPhone: '(032) 258-60-11',
+                    chancelleryPhone: '(032) 258-60-12',
+                    email: 'info_lviv@hsc.gov.ua',
+                    website: 'https://lviv.hsc.gov.ua',
+                    hours: 'Пн–Чт: 09:00–18:00, Пт: 09:00–16:45 (обід: 13:00–13:45)'
+                }
+            },
+            {
+                id: 'dnipro',
+                name: 'Дніпропетровська область',
+                shortName: 'Дніпропетровська обл.',
+                rsc: {
+                    fullName: 'Регіональний сервісний центр ГСЦ МВС в Дніпропетровській області',
+                    address: '49041, м. Дніпро, просп. Праці, 16',
+                    infoPhone: '(056) 720-97-50',
+                    receptionPhone: '(056) 720-97-51',
+                    chancelleryPhone: '(056) 720-97-52',
+                    email: 'info_dp@hsc.gov.ua',
+                    website: 'https://dp.hsc.gov.ua',
+                    hours: 'Пн–Чт: 09:00–18:00, Пт: 09:00–16:45 (обід: 13:00–13:45)'
+                }
+            },
+            {
+                id: 'kharkiv',
+                name: 'Харківська область',
+                shortName: 'Харківська обл.',
+                rsc: {
+                    fullName: 'Регіональний сервісний центр ГСЦ МВС в Харківській області',
+                    address: '61013, м. Харків, вул. Шевченка, 26',
+                    infoPhone: '(057) 704-15-80',
+                    receptionPhone: '(057) 704-15-81',
+                    chancelleryPhone: '(057) 704-15-82',
+                    email: 'info_kh@hsc.gov.ua',
+                    website: 'https://kh.hsc.gov.ua',
+                    hours: 'Пн–Чт: 09:00–18:00, Пт: 09:00–16:45 (обід: 13:00–13:45)'
+                }
+            }
+        ];
+
+        const TSC_DATA = [
+            {
+                code: '8041',
+                regionId: 'kyiv-city',
+                city: 'м. Київ',
+                address: '03115, м. Київ, вул. Перемоги, 20',
+                phones: ['(044) 450-56-16', '(044) 423-71-40'],
+                email: 'tsc8041@kyiv.hsc.gov.ua',
+                services: ['Прийом іспитів', 'Реєстрація ТЗ', 'Обмін посвідчення водія', 'Міжнародне ПВ']
+            },
+            {
+                code: '5141',
+                regionId: 'odesa',
+                city: 'м. Одеса',
+                address: '65114, м. Одеса, вул. Інглезі, 15-А',
+                phones: ['(048) 753-11-50'],
+                email: 'tsc5141@od.hsc.gov.ua',
+                services: ['Прийом іспитів', 'Реєстрація ТЗ', 'Обмін посвідчення водія', 'Міжнародне ПВ']
+            },
+            {
+                code: '5144',
+                regionId: 'odesa',
+                city: 'м. Одеса',
+                address: '65107, м. Одеса, просп. Академіка Глушка, 29',
+                phones: ['(048) 753-11-64'],
+                email: 'otk5144@od.hsc.gov.ua',
+                services: ["Обов'язковий технічний контроль (ОТК)", 'Реєстрація ТЗ', 'Обмін посвідчення водія']
+            },
+            {
+                code: '4641',
+                regionId: 'lviv',
+                city: 'м. Львів',
+                address: '79040, м. Львів, вул. Данила Апостола, 11',
+                phones: ['(032) 258-60-20'],
+                email: 'tsc4641@lviv.hsc.gov.ua',
+                services: ['Прийом іспитів', 'Реєстрація ТЗ', 'Обмін посвідчення водія']
+            },
+            {
+                code: '1241',
+                regionId: 'dnipro',
+                city: 'м. Дніпро',
+                address: '49041, м. Дніпро, просп. Праці, 16',
+                phones: ['(056) 720-97-60'],
+                email: 'tsc1241@dp.hsc.gov.ua',
+                services: ['Прийом іспитів', 'Реєстрація ТЗ', 'Обмін посвідчення водія']
+            },
+            {
+                code: '6341',
+                regionId: 'kharkiv',
+                city: 'м. Харків',
+                address: '61013, м. Харків, вул. Шевченка, 26',
+                phones: ['(057) 704-15-90'],
+                email: 'tsc6341@kh.hsc.gov.ua',
+                services: ['Прийом іспитів', 'Реєстрація ТЗ', 'Обмін посвідчення водія']
+            }
+        ];
+
+        let state = {
+            selectedRegion: 'all',
+            searchQuery: '',
+            selectedServices: [],
+            viewMode: 'table',
+            a11yEnabled: false,
+            cars: []
+        };
+
+        let formPhotoData = '';
+        let formCertData = '';
+        let formCertName = '';
+
+        const STANDARD_TSC_HOURS = 'Вт–Пт: 08:00–17:00, Сб: 08:00–15:45 (Нд–Пн: вихідні, без обідньої перерви)';
+
+        function escapeHtml(value) {
+            return String(value ?? '')
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#39;');
+        }
+
+        function formatDisplayDate(isoDate) {
+            if (!isoDate) return '—';
+            const parts = String(isoDate).split('-');
+            if (parts.length === 3) {
+                return `${parts[2]}.${parts[1]}.${parts[0]}`;
+            }
+            return isoDate;
+        }
+
+        function loadCarsFromStorage() {
+            try {
+                const raw = localStorage.getItem(CARS_STORAGE_KEY);
+                if (!raw) return [];
+                const parsed = JSON.parse(raw);
+                return Array.isArray(parsed) ? parsed : [];
+            } catch (e) {
+                return [];
+            }
+        }
+
+        function saveCarsToStorage() {
+            try {
+                localStorage.setItem(CARS_STORAGE_KEY, JSON.stringify(state.cars));
+            } catch (e) {
+                showToast('Не вдалося записати дані у локальне сховище браузера.');
+            }
+        }
+
+        function populateTscSelect() {
+            const select = document.getElementById('carTscUnit');
+            if (!select) return;
+            const currentVal = select.value;
+            select.innerHTML = TSC_DATA.map(t => {
+                const label = `ТСЦ № ${t.code} — ${t.address} (${t.city})`;
+                return `<option value="${escapeHtml(label)}">${escapeHtml(label)}</option>`;
+            }).join('');
+            if (currentVal) {
+                select.value = currentVal;
+            } else {
+                const glushkaDefault = 'ТСЦ № 5144 — 65107, м. Одеса, просп. Академіка Глушка, 29 (м. Одеса)';
+                if (Array.from(select.options).some(o => o.value === glushkaDefault)) {
+                    select.value = glushkaDefault;
+                }
+            }
+        }
+
+        function updateCarStats() {
+            const total = state.cars.length;
+            const passed = state.cars.filter(c => c.status === 'ТО пройдено').length;
+            const pending = total - passed;
+
+            const badge = document.getElementById('myAutoCountBadge');
+            if (badge) badge.textContent = String(total);
+
+            const elTotal = document.getElementById('statTotalCars');
+            const elPassed = document.getElementById('statPassedCars');
+            const elPending = document.getElementById('statPendingCars');
+
+            if (elTotal) elTotal.textContent = String(total);
+            if (elPassed) elPassed.textContent = String(passed);
+            if (elPending) elPending.textContent = String(pending);
+        }
+
+        function renderMyCarsList() {
+            updateCarStats();
+            const container = document.getElementById('myCarsListContainer');
+            if (!container) return;
+
+            if (!state.cars.length) {
+                container.innerHTML = `
+                    <div class="bg-white rounded-xl border border-hsc-border p-10 text-center space-y-3 shadow-sm">
+                        <div class="w-14 h-14 rounded-full bg-blue-50 text-hsc-blue flex items-center justify-center mx-auto text-2xl">
+                            <i class="fa-solid fa-car-side"></i>
+                        </div>
+                        <h3 class="font-extrabold text-base text-hsc-navy">У списку поки немає доданих авто на ТО</h3>
+                        <p class="text-xs sm:text-sm text-hsc-muted max-w-md mx-auto">
+                            Натисніть «Додати авто на ТО», щоб внести транспортний засіб, фото, дату проходження, номер сертифіката та результат.
+                        </p>
+                        <button type="button" onclick="openAddCarModal()" class="px-5 py-2.5 rounded-lg bg-hsc-blue hover:bg-hsc-blueHover text-white text-xs sm:text-sm font-bold inline-flex items-center gap-2 transition">
+                            <i class="fa-solid fa-plus text-hsc-yellow"></i>
+                            <span>Додати авто на ТО</span>
+                        </button>
+                    </div>
+                `;
+                return;
+            }
+
+            container.innerHTML = state.cars.map(car => {
+                const isPassed = car.status === 'ТО пройдено';
+                const isWarning = car.status === 'Потребує усунення зауважень';
+                const statusBadgeCls = isPassed
+                    ? 'bg-emerald-100 text-emerald-800 border-emerald-200'
+                    : isWarning
+                        ? 'bg-rose-100 text-rose-800 border-rose-200'
+                        : 'bg-amber-100 text-amber-800 border-amber-200';
+
+                const photoHtml = car.photoUrl
+                    ? `<img src="${car.photoUrl}" alt="${escapeHtml(car.makeModel)}" class="w-full sm:w-48 h-36 object-cover rounded-xl border border-hsc-border shrink-0">`
+                    : `<div class="w-full sm:w-48 h-36 rounded-xl bg-slate-100 border border-hsc-border flex flex-col items-center justify-center text-slate-400 shrink-0">
+                           <i class="fa-solid fa-car text-3xl mb-1"></i>
+                           <span class="text-[11px] font-medium">Фото не додано</span>
+                       </div>`;
+
+                return `
+                    <article class="bg-white rounded-xl border border-hsc-border p-4 sm:p-5 shadow-sm hover:border-hsc-blue/40 transition">
+                        <div class="flex flex-col sm:flex-row gap-4 sm:gap-5">
+                            ${photoHtml}
+                            <div class="flex-grow space-y-3 min-w-0">
+                                <div class="flex flex-wrap items-start justify-between gap-2">
+                                    <div>
+                                        <div class="flex flex-wrap items-center gap-2">
+                                            <span class="px-2.5 py-0.5 rounded bg-hsc-navy text-hsc-yellow font-extrabold text-xs tracking-wide">${escapeHtml(car.plate)}</span>
+                                            <h3 class="font-extrabold text-base sm:text-lg text-hsc-navy">${escapeHtml(car.makeModel)}</h3>
+                                            <span class="text-xs font-semibold text-hsc-muted">(${escapeHtml(car.year)} р.)</span>
+                                        </div>
+                                        <div class="text-xs text-hsc-muted mt-1 font-mono">VIN: ${escapeHtml(car.vin || '—')}</div>
+                                    </div>
+                                    <span class="px-3 py-1 rounded-full text-xs font-bold border ${statusBadgeCls}">
+                                        ${escapeHtml(car.status)}
+                                    </span>
+                                </div>
+
+                                <div class="grid grid-cols-1 md:grid-cols-3 gap-2.5 text-xs bg-slate-50 p-3 rounded-xl border border-hsc-border/80">
+                                    <div>
+                                        <span class="text-hsc-muted block text-[11px] font-semibold">Дата проходження ТО</span>
+                                        <span class="font-bold text-hsc-navy">${escapeHtml(formatDisplayDate(car.toDate))}</span>
+                                    </div>
+                                    <div>
+                                        <span class="text-hsc-muted block text-[11px] font-semibold">Сертифікат / Протокол</span>
+                                        <span class="font-bold text-hsc-navy">${escapeHtml(car.certNumber || 'Не вказано')}</span>
+                                    </div>
+                                    <div>
+                                        <span class="text-hsc-muted block text-[11px] font-semibold">Пробіг</span>
+                                        <span class="font-bold text-hsc-navy">${car.mileage ? `${Number(car.mileage).toLocaleString('uk-UA')} км` : '—'}</span>
+                                    </div>
+                                    <div class="md:col-span-3 pt-1 border-t border-hsc-border/60">
+                                        <span class="text-hsc-muted text-[11px] font-semibold">Підрозділ ТСЦ / Пункт ОТК: </span>
+                                        <span class="font-semibold text-hsc-navy">${escapeHtml(car.tscUnit || '—')}</span>
+                                    </div>
+                                    ${car.notes ? `<div class="md:col-span-3 text-hsc-text"><span class="text-hsc-muted font-semibold">Примітки:</span> ${escapeHtml(car.notes)}</div>` : ''}
+                                </div>
+
+                                <div class="flex flex-wrap items-center justify-between gap-2 pt-1">
+                                    <div class="flex flex-wrap items-center gap-2">
+                                        <button type="button" onclick="openCertModal('${escapeHtml(car.id)}')" class="px-3.5 py-1.5 rounded-lg bg-hsc-navy hover:bg-hsc-navyDark text-white text-xs font-bold inline-flex items-center gap-1.5 transition">
+                                            <i class="fa-solid fa-award text-hsc-yellow"></i>
+                                            <span>Сертифікат</span>
+                                        </button>
+                                        <button type="button" onclick="openEditCarModal('${escapeHtml(car.id)}')" class="px-3 py-1.5 rounded-lg border border-hsc-border bg-white hover:bg-slate-100 text-hsc-navy text-xs font-semibold inline-flex items-center gap-1.5 transition">
+                                            <i class="fa-regular fa-pen-to-square text-hsc-blue"></i>
+                                            <span>Редагувати</span>
+                                        </button>
+                                        <button type="button" onclick="openQrShareModal()" class="px-3 py-1.5 rounded-lg border border-hsc-border bg-blue-50/70 hover:bg-blue-100 text-hsc-blue text-xs font-semibold inline-flex items-center gap-1.5 transition">
+                                            <i class="fa-solid fa-qrcode"></i>
+                                            <span>QR-код</span>
+                                        </button>
+                                    </div>
+                                    <button type="button" onclick="deleteCarRecord('${escapeHtml(car.id)}')" class="px-3 py-1.5 rounded-lg text-rose-600 hover:bg-rose-50 text-xs font-semibold inline-flex items-center gap-1 transition">
+                                        <i class="fa-regular fa-trash-can"></i>
+                                        <span>Видалити</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                `;
+            }).join('');
+        }
+
+        function resetCarFormPreviews() {
+            formPhotoData = '';
+            formCertData = '';
+            formCertName = '';
+
+            const photoWrap = document.getElementById('carPhotoPreviewWrap');
+            const photoImg = document.getElementById('carPhotoPreviewImg');
+            const photoInput = document.getElementById('carPhotoInput');
+            if (photoWrap) photoWrap.classList.add('hidden');
+            if (photoImg) photoImg.src = '';
+            if (photoInput) photoInput.value = '';
+
+            const certWrap = document.getElementById('carCertPreviewWrap');
+            const certNameEl = document.getElementById('carCertFileName');
+            const certInput = document.getElementById('carCertInput');
+            if (certWrap) certWrap.classList.add('hidden');
+            if (certNameEl) certNameEl.textContent = '';
+            if (certInput) certInput.value = '';
+        }
+
+        function openAddCarModal() {
+            populateTscSelect();
+            resetCarFormPreviews();
+            document.getElementById('addCarModalTitle').textContent = 'Додати авто на технічний огляд (ТО)';
+            document.getElementById('carEditId').value = '';
+            document.getElementById('carMakeModel').value = '';
+            document.getElementById('carPlate').value = '';
+            document.getElementById('carYear').value = '';
+            document.getElementById('carVin').value = '';
+            document.getElementById('carToDate').value = MIN_TO_DATE;
+            document.getElementById('carMileage').value = '';
+            document.getElementById('carToStatus').value = 'ТО пройдено';
+            document.getElementById('carCertNumber').value = '';
+            document.getElementById('carNotes').value = '';
+
+            const modal = document.getElementById('addCarModal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function openEditCarModal(carId) {
+            const car = state.cars.find(c => c.id === carId);
+            if (!car) return;
+
+            populateTscSelect();
+            resetCarFormPreviews();
+
+            document.getElementById('addCarModalTitle').textContent = `Редагувати авто: ${car.makeModel}`;
+            document.getElementById('carEditId').value = car.id;
+            document.getElementById('carMakeModel').value = car.makeModel || '';
+            document.getElementById('carPlate').value = car.plate || '';
+            document.getElementById('carYear').value = car.year || '';
+            document.getElementById('carVin').value = car.vin || '';
+            document.getElementById('carToDate').value = car.toDate && car.toDate >= MIN_TO_DATE ? car.toDate : MIN_TO_DATE;
+            document.getElementById('carMileage').value = car.mileage || '';
+            document.getElementById('carToStatus').value = car.status || 'ТО пройдено';
+            document.getElementById('carCertNumber').value = car.certNumber || '';
+            document.getElementById('carNotes').value = car.notes || '';
+
+            const tscSelect = document.getElementById('carTscUnit');
+            if (tscSelect && car.tscUnit) {
+                if (!Array.from(tscSelect.options).some(o => o.value === car.tscUnit)) {
+                    const extraOpt = document.createElement('option');
+                    extraOpt.value = car.tscUnit;
+                    extraOpt.textContent = car.tscUnit;
+                    tscSelect.appendChild(extraOpt);
+                }
+                tscSelect.value = car.tscUnit;
+            }
+
+            if (car.photoUrl) {
+                formPhotoData = car.photoUrl;
+                document.getElementById('carPhotoPreviewImg').src = car.photoUrl;
+                document.getElementById('carPhotoPreviewWrap').classList.remove('hidden');
+            }
+
+            if (car.certDataUrl || car.certFileName) {
+                formCertData = car.certDataUrl || '';
+                formCertName = car.certFileName || 'Прикріплений файл сертифіката';
+                document.getElementById('carCertFileName').textContent = formCertName;
+                document.getElementById('carCertPreviewWrap').classList.remove('hidden');
+            }
+
+            const modal = document.getElementById('addCarModal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function compressImageFile(file, maxWidth, quality, callback) {
+            const reader = new FileReader();
+            reader.onload = function (ev) {
+                const img = new Image();
+                img.onload = function () {
+                    const canvas = document.createElement('canvas');
+                    let width = img.width;
+                    let height = img.height;
+                    if (width > maxWidth) {
+                        height = Math.round((height * maxWidth) / width);
+                        width = maxWidth;
+                    }
+                    canvas.width = width;
+                    canvas.height = height;
+                    const ctx = canvas.getContext('2d');
+                    ctx.drawImage(img, 0, 0, width, height);
+                    callback(canvas.toDataURL('image/jpeg', quality));
+                };
+                img.onerror = function () {
+                    callback(ev.target.result);
+                };
+                img.src = ev.target.result;
+            };
+            reader.readAsDataURL(file);
+        }
+
+        function handleCarPhotoUpload(event) {
+            const file = event.target.files && event.target.files[0];
+            if (!file) return;
+            compressImageFile(file, 900, 0.78, (dataUrl) => {
+                formPhotoData = dataUrl;
+                document.getElementById('carPhotoPreviewImg').src = dataUrl;
+                document.getElementById('carPhotoPreviewWrap').classList.remove('hidden');
+            });
+        }
+
+        function clearCarPhotoPreview() {
+            formPhotoData = '';
+            document.getElementById('carPhotoPreviewImg').src = '';
+            document.getElementById('carPhotoPreviewWrap').classList.add('hidden');
+            document.getElementById('carPhotoInput').value = '';
+        }
+
+        function handleCarCertUpload(event) {
+            const file = event.target.files && event.target.files[0];
+            if (!file) return;
+            formCertName = file.name;
+            if (file.type && file.type.startsWith('image/')) {
+                compressImageFile(file, 1000, 0.8, (dataUrl) => {
+                    formCertData = dataUrl;
+                    document.getElementById('carCertFileName').textContent = formCertName;
+                    document.getElementById('carCertPreviewWrap').classList.remove('hidden');
+                });
+            } else {
+                const reader = new FileReader();
+                reader.onload = function (ev) {
+                    formCertData = ev.target.result;
+                    document.getElementById('carCertFileName').textContent = formCertName;
+                    document.getElementById('carCertPreviewWrap').classList.remove('hidden');
+                };
+                reader.readAsDataURL(file);
+            }
+        }
+
+        function clearCarCertPreview() {
+            formCertData = '';
+            formCertName = '';
+            document.getElementById('carCertFileName').textContent = '';
+            document.getElementById('carCertPreviewWrap').classList.add('hidden');
+            document.getElementById('carCertInput').value = '';
+        }
+
+        function saveCarToList(event) {
+            event.preventDefault();
+            const editId = document.getElementById('carEditId').value;
+            const rawDate = document.getElementById('carToDate').value;
+            const validDate = rawDate && rawDate >= MIN_TO_DATE ? rawDate : MIN_TO_DATE;
+
+            const carRecord = {
+                id: editId || `car_${Date.now()}_${Math.random().toString(36).slice(2, 7)}`,
+                makeModel: document.getElementById('carMakeModel').value.trim(),
+                plate: document.getElementById('carPlate').value.trim().toUpperCase(),
+                year: document.getElementById('carYear').value.trim(),
+                vin: document.getElementById('carVin').value.trim().toUpperCase(),
+                toDate: validDate,
+                mileage: document.getElementById('carMileage').value.trim(),
+                status: document.getElementById('carToStatus').value,
+                certNumber: document.getElementById('carCertNumber').value.trim(),
+                tscUnit: document.getElementById('carTscUnit').value,
+                notes: document.getElementById('carNotes').value.trim(),
+                photoUrl: formPhotoData || '',
+                certDataUrl: formCertData || '',
+                certFileName: formCertName || ''
+            };
+
+            if (editId) {
+                const idx = state.cars.findIndex(c => c.id === editId);
+                if (idx !== -1) {
+                    state.cars[idx] = carRecord;
+                } else {
+                    state.cars.unshift(carRecord);
+                }
+                showToast(`Дані авто ${carRecord.makeModel} оновлено та збережено.`);
+            } else {
+                state.cars.unshift(carRecord);
+                showToast(`Авто ${carRecord.makeModel} (${carRecord.plate}) додано на ТО.`);
+            }
+
+            saveCarsToStorage();
+            renderMyCarsList();
+            closeModal('addCarModal');
+        }
+
+        function deleteCarRecord(carId) {
+            state.cars = state.cars.filter(c => c.id !== carId);
+            saveCarsToStorage();
+            renderMyCarsList();
+            showToast('Запис про авто видалено.');
+        }
+
+        function openCertModal(carId) {
+            const car = state.cars.find(c => c.id === carId);
+            if (!car) return;
+
+            document.getElementById('certModalTitle').textContent = `Сертифікат ТО — ${car.makeModel} (${car.plate})`;
+
+            const isPassed = car.status === 'ТО пройдено';
+            const resultBadge = isPassed
+                ? `<span class="px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 font-bold text-xs">${escapeHtml(car.status)}</span>`
+                : `<span class="px-2.5 py-1 rounded-full bg-amber-100 text-amber-800 font-bold text-xs">${escapeHtml(car.status)}</span>`;
+
+            let attachmentHtml = '';
+            if (car.certDataUrl && car.certDataUrl.startsWith('data:image/')) {
+                attachmentHtml = `
+                    <div class="pt-2">
+                        <div class="text-xs font-bold uppercase text-hsc-muted mb-1.5">Прикріплене зображення сертифіката</div>
+                        <img src="${car.certDataUrl}" alt="Сертифікат ТО" class="w-full max-h-80 object-contain rounded-xl border border-hsc-border bg-slate-50">
+                    </div>
+                `;
+            } else if (car.certDataUrl) {
+                attachmentHtml = `
+                    <div class="p-3 rounded-xl bg-blue-50 border border-blue-200 text-xs text-hsc-navy">
+                        <strong>Прикріплений файл:</strong> ${escapeHtml(car.certFileName || 'Документ сертифіката')}
+                    </div>
+                `;
+            }
+
+            document.getElementById('certModalBody').innerHTML = `
+                <div class="bg-slate-50 border border-hsc-border rounded-xl p-4 space-y-3">
+                    <div class="flex flex-wrap items-center justify-between gap-2 pb-2 border-b border-hsc-border/70">
+                        <div>
+                            <div class="text-xs text-hsc-muted font-semibold">Транспортний засіб</div>
+                            <div class="font-extrabold text-hsc-navy text-base">${escapeHtml(car.makeModel)} • <span class="font-mono">${escapeHtml(car.plate)}</span></div>
+                        </div>
+                        ${resultBadge}
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs">
+                        <div>
+                            <span class="text-hsc-muted block font-semibold">Дата проходження</span>
+                            <span class="font-bold text-hsc-navy text-sm">${escapeHtml(formatDisplayDate(car.toDate))}</span>
+                        </div>
+                        <div>
+                            <span class="text-hsc-muted block font-semibold">Номер сертифіката</span>
+                            <span class="font-bold text-hsc-navy text-sm font-mono">${escapeHtml(car.certNumber || 'Не вказано')}</span>
+                        </div>
+                        <div>
+                            <span class="text-hsc-muted block font-semibold">Результат</span>
+                            <span class="font-bold text-hsc-navy text-sm">${escapeHtml(car.status)}</span>
+                        </div>
+                    </div>
+                    <div class="text-xs pt-1">
+                        <span class="text-hsc-muted font-semibold">Пункт ОТК / ТСЦ: </span>
+                        <span class="font-semibold text-hsc-navy">${escapeHtml(car.tscUnit || '—')}</span>
+                    </div>
+                </div>
+                ${attachmentHtml}
+            `;
+
+            const modal = document.getElementById('certViewModal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function exportCarsJson() {
+            const payload = {
+                exportedAt: new Date().toISOString(),
+                portal: DEFAULT_PORTAL_URL,
+                cars: state.cars
+            };
+            const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json;charset=utf-8' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            const today = new Date().toISOString().slice(0, 10);
+            a.href = url;
+            a.download = `hsc-my-auto-to-${today}.json`;
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+            showToast('Базу авто на ТО збережено у файл JSON.');
+        }
+
+        function triggerImportCarsJson() {
+            const input = document.getElementById('importCarsJsonInput');
+            if (input) input.click();
+        }
+
+        function handleImportCarsJson(event) {
+            const file = event.target.files && event.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = function (ev) {
+                try {
+                    const parsed = JSON.parse(ev.target.result);
+                    const importedCars = Array.isArray(parsed) ? parsed : (Array.isArray(parsed.cars) ? parsed.cars : null);
+                    if (!importedCars) {
+                        showToast('Невірний формат файлу JSON.');
+                        return;
+                    }
+                    state.cars = importedCars;
+                    saveCarsToStorage();
+                    renderMyCarsList();
+                    showToast(`Завантажено авто з файлу: ${importedCars.length}`);
+                } catch (err) {
+                    showToast('Помилка читання JSON-файлу.');
+                } finally {
+                    event.target.value = '';
+                }
+            };
+            reader.readAsText(file);
+        }
+
+        function encodeCarsForQr(carsList, includePhotos) {
+            const slimCars = carsList.map(c => ({
+                id: c.id,
+                makeModel: c.makeModel,
+                plate: c.plate,
+                year: c.year,
+                vin: c.vin,
+                toDate: c.toDate,
+                mileage: c.mileage,
+                status: c.status,
+                certNumber: c.certNumber,
+                tscUnit: c.tscUnit,
+                notes: c.notes,
+                photoUrl: includePhotos ? (c.photoUrl || '') : ''
+            }));
+            const jsonStr = JSON.stringify(slimCars);
+            const utf8Bytes = new TextEncoder().encode(jsonStr);
+            let binary = '';
+            for (let i = 0; i < utf8Bytes.length; i++) {
+                binary += String.fromCharCode(utf8Bytes[i]);
+            }
+            return btoa(binary).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+        }
+
+        function decodeCarsFromHash() {
+            try {
+                const hash = window.location.hash || '';
+                const match = hash.match(/cars=([A-Za-z0-9\-_]+)/);
+                if (!match || !match[1]) return null;
+                let base64 = match[1].replace(/-/g, '+').replace(/_/g, '/');
+                while (base64.length % 4) base64 += '=';
+                const binary = atob(base64);
+                const bytes = new Uint8Array(binary.length);
+                for (let i = 0; i < binary.length; i++) {
+                    bytes[i] = binary.charCodeAt(i);
+                }
+                const jsonStr = new TextDecoder().decode(bytes);
+                const parsed = JSON.parse(jsonStr);
+                return Array.isArray(parsed) ? parsed : null;
+            } catch (e) {
+                return null;
+            }
+        }
+
+        function openQrShareModal() {
+            const baseInput = document.getElementById('qrBaseUrlInput');
+            if (baseInput && !baseInput.value) {
+                const currentOriginHref = window.location.href.split('#')[0];
+                baseInput.value = currentOriginHref.startsWith('http') ? currentOriginHref : DEFAULT_PORTAL_URL;
+            }
+            refreshQrCodePreview();
+            const modal = document.getElementById('qrShareModal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function refreshQrCodePreview() {
+            const baseInput = document.getElementById('qrBaseUrlInput');
+            const outInput = document.getElementById('qrShareUrlOutput');
+            const qrImg = document.getElementById('qrCodeImage');
+            const statusEl = document.getElementById('qrStatusText');
+
+            const baseUrl = (baseInput && baseInput.value.trim()) ? baseInput.value.trim().split('#')[0] : DEFAULT_PORTAL_URL;
+
+            if (!state.cars.length) {
+                if (outInput) outInput.value = baseUrl;
+                if (qrImg) qrImg.src = `https://api.qrserver.com/v1/create-qr-code/?size=260x260&data=${encodeURIComponent(baseUrl)}`;
+                if (statusEl) statusEl.textContent = 'Додайте хоча б одне авто на ТО, щоб вшити його дані у QR-код.';
+                return;
+            }
+
+            let encoded = encodeCarsForQr(state.cars, true);
+            let fullUrl = `${baseUrl}#cars=${encoded}`;
+            let photoIncluded = true;
+
+            if (fullUrl.length > 2600) {
+                encoded = encodeCarsForQr(state.cars, false);
+                fullUrl = `${baseUrl}#cars=${encoded}`;
+                photoIncluded = false;
+            }
+
+            if (outInput) outInput.value = fullUrl;
+            if (qrImg) {
+                qrImg.src = `https://api.qrserver.com/v1/create-qr-code/?size=260x260&margin=1&data=${encodeURIComponent(fullUrl)}`;
+            }
+            if (statusEl) {
+                statusEl.textContent = photoIncluded
+                    ? `У QR-код вшито авто (${state.cars.length}) разом із фото та даними ТО.`
+                    : `Фото завелике для QR-коду, але всі текстові дані авто (${state.cars.length}) та ТО успішно вшито у посилання.`;
+            }
+        }
+
+        function copyQrShareUrl() {
+            const outInput = document.getElementById('qrShareUrlOutput');
+            if (!outInput || !outInput.value) return;
+            copyToClipboard(outInput.value, 'Посилання для QR-коду скопійовано');
+        }
+
+        function initRegionSelector() {
+            const selectEl = document.getElementById('regionSelect');
+            if (!selectEl) return;
+            selectEl.innerHTML = `<option value="all">Усі регіони України (${TSC_DATA.length} підрозділів)</option>` +
+                REGIONS_DATA.map(r => `<option value="${r.id}">${r.name}</option>`).join('');
+            renderRegionPills();
+        }
+
+        function renderRegionPills() {
+            const container = document.getElementById('regionPillsContainer');
+            if (!container) return;
+
+            const allBtn = `
+                <button type="button" onclick="handleRegionChange('all')" class="px-3 py-1.5 rounded-lg text-xs font-semibold transition ${state.selectedRegion === 'all' ? 'bg-hsc-navy text-white shadow-xs' : 'bg-slate-100 hover:bg-slate-200 text-hsc-text'}">
+                    Усі регіони
+                </button>
+            `;
+
+            const pills = REGIONS_DATA.map(r => {
+                const activeCls = state.selectedRegion === r.id
+                    ? 'bg-hsc-blue text-white shadow-xs'
+                    : 'bg-slate-100 hover:bg-blue-50 text-hsc-text hover:text-hsc-blue';
+                return `
+                    <button type="button" onclick="handleRegionChange('${r.id}')" class="inline-flex items-center px-3 py-1.5 rounded-lg text-xs font-semibold transition ${activeCls}">
+                        ${r.shortName}
+                    </button>
+                `;
+            }).join('');
+
+            container.innerHTML = allBtn + pills;
+        }
+
+        function handleRegionChange(regionId) {
+            state.selectedRegion = regionId;
+            const selectEl = document.getElementById('regionSelect');
+            if (selectEl) selectEl.value = regionId;
+            renderRegionPills();
+            applyFilters();
+        }
+
+        function clearSearch() {
+            const input = document.getElementById('searchInput');
+            if (input) input.value = '';
+            applyFilters();
+        }
+
+        function resetAllFilters() {
+            state.selectedRegion = 'all';
+            state.searchQuery = '';
+            state.selectedServices = [];
+            const selectEl = document.getElementById('regionSelect');
+            if (selectEl) selectEl.value = 'all';
+            const input = document.getElementById('searchInput');
+            if (input) input.value = '';
+            document.querySelectorAll('.service-checkbox').forEach(cb => cb.checked = false);
+            renderRegionPills();
+            applyFilters();
+        }
+
+        function setViewMode(mode) {
+            state.viewMode = mode;
+            const tableBtn = document.getElementById('viewTableBtn');
+            const cardsBtn = document.getElementById('viewCardsBtn');
+            if (mode === 'table') {
+                tableBtn.className = 'px-2.5 py-1.5 rounded-md text-xs font-semibold bg-white text-hsc-navy shadow-sm flex items-center gap-1.5 transition';
+                cardsBtn.className = 'px-2.5 py-1.5 rounded-md text-xs font-semibold text-hsc-muted hover:text-hsc-navy flex items-center gap-1.5 transition';
+            } else {
+                cardsBtn.className = 'px-2.5 py-1.5 rounded-md text-xs font-semibold bg-white text-hsc-navy shadow-sm flex items-center gap-1.5 transition';
+                tableBtn.className = 'px-2.5 py-1.5 rounded-md text-xs font-semibold text-hsc-muted hover:text-hsc-navy flex items-center gap-1.5 transition';
+            }
+            applyFilters();
+        }
+
+        function applyFilters() {
+            const searchInput = document.getElementById('searchInput');
+            state.searchQuery = searchInput ? searchInput.value.trim().toLowerCase() : '';
+
+            const clearBtn = document.getElementById('clearSearchBtn');
+            if (clearBtn) {
+                clearBtn.classList.toggle('hidden', !state.searchQuery);
+                clearBtn.classList.toggle('flex', Boolean(state.searchQuery));
+            }
+
+            state.selectedServices = Array.from(document.querySelectorAll('.service-checkbox:checked')).map(cb => cb.value);
+
+            const filteredTsc = TSC_DATA.filter(tsc => {
+                if (state.selectedRegion !== 'all' && tsc.regionId !== state.selectedRegion) return false;
+                if (state.searchQuery) {
+                    const region = REGIONS_DATA.find(r => r.id === tsc.regionId);
+                    const haystack = `${tsc.code} ${tsc.city} ${tsc.address} ${region ? region.name : ''}`.toLowerCase();
+                    if (!haystack.includes(state.searchQuery)) return false;
+                }
+                if (state.selectedServices.length > 0) {
+                    const hasAll = state.selectedServices.every(srv => tsc.services.includes(srv));
+                    if (!hasAll) return false;
+                }
+                return true;
+            });
+
+            const badge = document.getElementById('resultsCountBadge');
+            if (badge) badge.textContent = `Знайдено: ${filteredTsc.length} ТСЦ`;
+
+            renderRscCard();
+            renderTscDirectory(filteredTsc);
+        }
+
+        function renderRscCard() {
+            const container = document.getElementById('rscContainer');
+            if (!container) return;
+
+            if (state.selectedRegion === 'all') {
+                container.innerHTML = '';
+                return;
+            }
+
+            const region = REGIONS_DATA.find(r => r.id === state.selectedRegion);
+            if (!region) {
+                container.innerHTML = '';
+                return;
+            }
+
+            const rsc = region.rsc;
+            container.innerHTML = `
+                <section aria-label="Регіональний сервісний центр" class="bg-white rounded-xl border-2 border-hsc-blue/30 shadow-sm overflow-hidden">
+                    <div class="bg-gradient-to-r from-hsc-navy to-hsc-blue text-white px-5 py-3.5 flex flex-wrap items-center justify-between gap-2">
+                        <div class="flex items-center gap-2.5">
+                            <span class="px-2 py-0.5 rounded bg-hsc-yellow text-hsc-navy font-extrabold text-xs uppercase">РСЦ ГСЦ МВС</span>
+                            <h2 class="font-bold text-sm sm:text-base">${escapeHtml(rsc.fullName)}</h2>
+                        </div>
+                        <a href="${rsc.website}" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-hsc-yellow hover:underline inline-flex items-center gap-1">
+                            <span>Офіційний сайт регіону</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                        </a>
+                    </div>
+                    <div class="p-5 grid grid-cols-1 md:grid-cols-3 gap-4 text-xs sm:text-sm">
+                        <div class="space-y-1.5">
+                            <div class="text-hsc-muted font-semibold uppercase text-[11px]">Адреса та графік роботи</div>
+                            <div class="font-bold text-hsc-navy flex items-start gap-2">
+                                <i class="fa-solid fa-location-dot text-hsc-blue mt-1"></i>
+                                <span>${escapeHtml(rsc.address)}</span>
+                            </div>
+                            <div class="text-hsc-muted flex items-start gap-2">
+                                <i class="fa-regular fa-clock text-hsc-blue mt-0.5"></i>
+                                <span>${escapeHtml(rsc.hours)}</span>
+                            </div>
+                        </div>
+                        <div class="space-y-1.5">
+                            <div class="text-hsc-muted font-semibold uppercase text-[11px]">Контактні телефони РСЦ</div>
+                            <div><span class="text-hsc-muted">Довідкова:</span> <a href="tel:${rsc.infoPhone.replace(/[^+\d]/g, '')}" class="font-bold text-hsc-blue hover:underline">${escapeHtml(rsc.infoPhone)}</a></div>
+                            <div><span class="text-hsc-muted">Приймальня:</span> <span class="font-semibold">${escapeHtml(rsc.receptionPhone)}</span></div>
+                            <div><span class="text-hsc-muted">Канцелярія:</span> <span class="font-semibold">${escapeHtml(rsc.chancelleryPhone)}</span></div>
+                        </div>
+                        <div class="space-y-2 flex flex-col justify-between">
+                            <div>
+                                <div class="text-hsc-muted font-semibold uppercase text-[11px]">Електронна пошта</div>
+                                <a href="mailto:${escapeHtml(rsc.email)}" class="font-bold text-hsc-navy hover:text-hsc-blue">${escapeHtml(rsc.email)}</a>
+                            </div>
+                            <div class="flex flex-wrap gap-2 pt-1">
+                                <a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(rsc.address)}" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-hsc-navy font-semibold text-xs inline-flex items-center gap-1.5 transition">
+                                    <i class="fa-solid fa-map-location-dot text-hsc-blue"></i>
+                                    <span>На карті</span>
+                                </a>
+                                <button type="button" onclick="openEQueueModal('${escapeHtml(rsc.fullName)}')" class="px-3 py-1.5 rounded-lg bg-hsc-blue hover:bg-hsc-blueHover text-white font-semibold text-xs inline-flex items-center gap-1.5 transition">
+                                    <i class="fa-regular fa-calendar-check text-hsc-yellow"></i>
+                                    <span>Е-Запис</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            `;
+        }
+
+        function renderTscDirectory(list) {
+            const container = document.getElementById('tscDirectoryContainer');
+            if (!container) return;
+
+            if (list.length === 0) {
+                container.innerHTML = `
+                    <div class="bg-white rounded-xl border border-hsc-border p-10 text-center space-y-3">
+                        <div class="w-12 h-12 rounded-full bg-slate-100 text-hsc-muted flex items-center justify-center mx-auto text-xl">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                        </div>
+                        <h3 class="font-bold text-base text-hsc-navy">За вашим запитом підрозділів не знайдено</h3>
+                        <button type="button" onclick="resetAllFilters()" class="px-4 py-2 rounded-lg bg-hsc-blue hover:bg-hsc-blueHover text-white text-xs font-bold transition">
+                            Скинути всі фільтри
+                        </button>
+                    </div>
+                `;
+                return;
+            }
+
+            if (state.viewMode === 'table') {
+                const rows = list.map(tsc => {
+                    const region = REGIONS_DATA.find(r => r.id === tsc.regionId);
+                    const phonesHtml = tsc.phones.map(p => `
+                        <div class="flex items-center gap-1.5">
+                            <a href="tel:${p.replace(/[^+\d]/g, '')}" class="font-semibold text-hsc-navy hover:text-hsc-blue whitespace-nowrap">${escapeHtml(p)}</a>
+                            <button type="button" onclick="copyToClipboard('${escapeHtml(p)}', 'Номер ${escapeHtml(p)} скопійовано')" class="text-slate-400 hover:text-hsc-navy" title="Скопіювати">
+                                <i class="fa-regular fa-copy text-[11px]"></i>
+                            </button>
+                        </div>
+                    `).join('');
+
+                    const servicesHtml = tsc.services.map(s => `
+                        <span class="inline-block px-2 py-0.5 rounded bg-slate-100 text-hsc-text text-[11px] font-medium border border-slate-200">${escapeHtml(s)}</span>
+                    `).join(' ');
+
+                    return `
+                        <tr class="hover:bg-blue-50/40 transition align-top">
+                            <td class="py-4 px-4 whitespace-nowrap">
+                                <span class="inline-flex items-center px-2.5 py-1 rounded-md bg-hsc-navy text-hsc-yellow font-extrabold text-xs">
+                                    ТСЦ № ${escapeHtml(tsc.code)}
+                                </span>
+                                <div class="text-[11px] text-hsc-muted mt-1">${region ? escapeHtml(region.shortName) : ''}</div>
+                            </td>
+                            <td class="py-4 px-4">
+                                <div class="font-bold text-hsc-navy text-sm">${escapeHtml(tsc.city)}</div>
+                                <div class="text-xs text-hsc-text mt-0.5">${escapeHtml(tsc.address)}</div>
+                                <a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(tsc.address)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-[11px] font-semibold text-hsc-blue hover:underline mt-1">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                    <span>Маршрут на карті</span>
+                                </a>
+                            </td>
+                            <td class="py-4 px-4 space-y-1 text-xs">
+                                ${phonesHtml}
+                                <div class="text-[11px] text-hsc-muted pt-0.5">${escapeHtml(tsc.email)}</div>
+                            </td>
+                            <td class="py-4 px-4">
+                                <div class="flex flex-wrap gap-1 max-w-xs">${servicesHtml}</div>
+                            </td>
+                            <td class="py-4 px-4 whitespace-nowrap text-right">
+                                <div class="flex flex-col gap-1.5 items-end">
+                                    <button type="button" onclick="openTscDetailModal('${escapeHtml(tsc.code)}')" class="px-3 py-1.5 rounded-lg border border-hsc-border bg-white hover:bg-slate-100 text-hsc-navy font-semibold text-xs inline-flex items-center justify-center gap-1.5 transition">
+                                        <i class="fa-solid fa-circle-info text-hsc-blue"></i>
+                                        <span>Детальніше</span>
+                                    </button>
+                                    <button type="button" onclick="openEQueueModal('ТСЦ МВС № ${escapeHtml(tsc.code)} (${escapeHtml(tsc.address)})')" class="px-3 py-1.5 rounded-lg bg-hsc-blue hover:bg-hsc-blueHover text-white font-semibold text-xs inline-flex items-center justify-center gap-1.5 transition">
+                                        <i class="fa-regular fa-calendar-check text-hsc-yellow"></i>
+                                        <span>Е-Запис</span>
+                                    </button>
+                                </div>
+                            </td>
+                        </tr>
+                    `;
+                }).join('');
+
+                container.innerHTML = `
+                    <div class="bg-white rounded-xl border border-hsc-border shadow-sm overflow-hidden">
+                        <div class="overflow-x-auto">
+                            <table class="w-full text-left border-collapse">
+                                <thead>
+                                    <tr class="bg-slate-100 border-b border-hsc-border text-[11px] font-extrabold uppercase tracking-wider text-hsc-navy">
+                                        <th class="py-3.5 px-4">Код ТСЦ</th>
+                                        <th class="py-3.5 px-4">Населений пункт та адреса</th>
+                                        <th class="py-3.5 px-4">Контакти</th>
+                                        <th class="py-3.5 px-4">Послуги підрозділу</th>
+                                        <th class="py-3.5 px-4 text-right">Дії</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="divide-y divide-hsc-border text-sm">
+                                    ${rows}
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                `;
+            } else {
+                const cards = list.map(tsc => {
+                    const region = REGIONS_DATA.find(r => r.id === tsc.regionId);
+                    const servicesHtml = tsc.services.map(s => `
+                        <span class="inline-block px-2 py-0.5 rounded bg-slate-100 text-hsc-text text-[11px] font-medium border border-slate-200">${escapeHtml(s)}</span>
+                    `).join(' ');
+
+                    return `
+                        <article class="bg-white rounded-xl border border-hsc-border p-5 shadow-sm flex flex-col justify-between gap-4 hover:border-hsc-blue/50 transition">
+                            <div class="space-y-3">
+                                <div class="flex items-center justify-between gap-2">
+                                    <span class="px-2.5 py-1 rounded-md bg-hsc-navy text-hsc-yellow font-extrabold text-xs">ТСЦ № ${escapeHtml(tsc.code)}</span>
+                                    <span class="text-xs font-semibold text-hsc-muted">${region ? escapeHtml(region.shortName) : ''}</span>
+                                </div>
+                                <div>
+                                    <h3 class="font-extrabold text-base text-hsc-navy">${escapeHtml(tsc.city)}</h3>
+                                    <p class="text-xs text-hsc-text mt-1">${escapeHtml(tsc.address)}</p>
+                                </div>
+                                <div class="text-xs space-y-1 pt-1 border-t border-hsc-border/70">
+                                    ${tsc.phones.map(p => `
+                                        <div class="flex items-center justify-between">
+                                            <a href="tel:${p.replace(/[^+\d]/g, '')}" class="font-bold text-hsc-blue hover:underline">${escapeHtml(p)}</a>
+                                            <button type="button" onclick="copyToClipboard('${escapeHtml(p)}', 'Номер ${escapeHtml(p)} скопійовано')" class="text-slate-400 hover:text-hsc-navy text-xs"><i class="fa-regular fa-copy"></i></button>
+                                        </div>
+                                    `).join('')}
+                                </div>
+                                <div class="flex flex-wrap gap-1 pt-1">
+                                    ${servicesHtml}
+                                </div>
+                            </div>
+
+                            <div class="pt-3 border-t border-hsc-border flex flex-wrap items-center gap-2">
+                                <button type="button" onclick="openTscDetailModal('${escapeHtml(tsc.code)}')" class="flex-1 py-2 px-2.5 rounded-lg border border-hsc-border bg-slate-50 hover:bg-slate-100 text-hsc-navy font-semibold text-xs transition">
+                                    Детальніше
+                                </button>
+                                <button type="button" onclick="openEQueueModal('ТСЦ МВС № ${escapeHtml(tsc.code)} (${escapeHtml(tsc.address)})')" class="py-2 px-3 rounded-lg bg-hsc-blue hover:bg-hsc-blueHover text-white font-semibold text-xs transition">
+                                    Е-Запис
+                                </button>
+                            </div>
+                        </article>
+                    `;
+                }).join('');
+
+                container.innerHTML = `<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">${cards}</div>`;
+            }
+        }
+
+        function openTscDetailModal(code) {
+            const tsc = TSC_DATA.find(item => item.code === code);
+            if (!tsc) return;
+            const region = REGIONS_DATA.find(r => r.id === tsc.regionId);
+
+            document.getElementById('modalTscBadge').textContent = `ТСЦ № ${tsc.code}`;
+            document.getElementById('modalTscTitle').textContent = `Територіальний сервісний центр МВС № ${tsc.code}`;
+
+            document.getElementById('modalTscBody').innerHTML = `
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 bg-slate-50 p-4 rounded-xl border border-hsc-border">
+                    <div>
+                        <div class="text-xs font-bold uppercase text-hsc-muted">Регіон та місто</div>
+                        <div class="font-bold text-hsc-navy mt-0.5">${region ? escapeHtml(region.name) : ''}, ${escapeHtml(tsc.city)}</div>
+                    </div>
+                    <div>
+                        <div class="text-xs font-bold uppercase text-hsc-muted">Графік прийому</div>
+                        <div class="font-semibold text-hsc-text mt-0.5">${escapeHtml(STANDARD_TSC_HOURS)}</div>
+                    </div>
+                    <div class="sm:col-span-2">
+                        <div class="text-xs font-bold uppercase text-hsc-muted">Адреса розташування</div>
+                        <div class="font-bold text-hsc-navy mt-0.5">${escapeHtml(tsc.address)}</div>
+                    </div>
+                    <div>
+                        <div class="text-xs font-bold uppercase text-hsc-muted">Телефони</div>
+                        <div class="font-bold text-hsc-blue mt-0.5">${escapeHtml(tsc.phones.join(', '))}</div>
+                    </div>
+                    <div>
+                        <div class="text-xs font-bold uppercase text-hsc-muted">Електронна пошта</div>
+                        <div class="font-semibold text-hsc-navy mt-0.5">${escapeHtml(tsc.email)}</div>
+                    </div>
+                </div>
+            `;
+
+            document.getElementById('modalEQueueBtn').onclick = function () {
+                closeModal('tscDetailModal');
+                openEQueueModal(`ТСЦ МВС № ${tsc.code} (${tsc.address})`);
+            };
+
+            const modal = document.getElementById('tscDetailModal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function openEQueueModal(unitLabel) {
+            document.getElementById('eQueueSelectedUnit').textContent = unitLabel;
+            const modal = document.getElementById('eQueueModal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeModal(modalId) {
+            const modal = document.getElementById(modalId);
+            if (!modal) return;
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closeModal('addCarModal');
+                closeModal('certViewModal');
+                closeModal('qrShareModal');
+                closeModal('tscDetailModal');
+                closeModal('eQueueModal');
+            }
+        });
+
+        ['addCarModal', 'certViewModal', 'qrShareModal', 'tscDetailModal', 'eQueueModal'].forEach(id => {
+            const el = document.getElementById(id);
+            if (el) {
+                el.addEventListener('click', (e) => {
+                    if (e.target.id === id) closeModal(id);
+                });
+            }
+        });
+
+        function submitEQueueBooking(event) {
+            event.preventDefault();
+            const ticketNum = Math.floor(100 + Math.random() * 899);
+            closeModal('eQueueModal');
+            showToast(`Ваш електронний талон № Е-${ticketNum} успішно сформовано!`);
+        }
+
+        function submitOfficialAppeal(event) {
+            event.preventDefault();
+            event.target.reset();
+            showToast('Офіційне електронне звернення зареєстровано.');
+        }
+
+        function switchTopTab(tabKey) {
+            const meta = {
+                'my-auto-to': {
+                    section: 'Технічний огляд',
+                    title: 'Мої авто на ТО',
+                    subtitle: 'Додавайте транспортні засоби на обов’язковий технічний огляд, зберігайте фото, протоколи, сертифікати та діліться даними через QR-код.'
+                },
+                'rsc-tsc': {
+                    section: 'Контакти',
+                    title: 'Контакти РСЦ та ТСЦ',
+                    subtitle: 'Актуальні адреси, телефони, графік роботи та перелік послуг регіональних і територіальних сервісних центрів МВС України.'
+                },
+                'gsc': {
+                    section: 'Контакти',
+                    title: 'Контакти ГСЦ',
+                    subtitle: 'Офіційні контактні дані Головного сервісного центру МВС України.'
+                },
+                'schedule': {
+                    section: 'Інформація',
+                    title: 'Розпорядок роботи',
+                    subtitle: 'Графік прийому громадян у територіальних та регіональних сервісних центрах МВС.'
+                },
+                'appeal': {
+                    section: 'Звернення',
+                    title: 'Електронне звернення',
+                    subtitle: 'Надішліть офіційне звернення до Головного сервісного центру МВС України.'
+                }
+            };
+
+            const current = meta[tabKey] || meta['my-auto-to'];
+
+            document.querySelectorAll('.tab-section').forEach(sec => sec.classList.add('hidden'));
+            const activeSec = document.getElementById(`section-${tabKey}`);
+            if (activeSec) activeSec.classList.remove('hidden');
+
+            document.querySelectorAll('.top-nav-tab').forEach(btn => {
+                btn.classList.remove('font-semibold', 'bg-blue-50', 'text-hsc-blue', 'border-b-2', 'border-hsc-blue');
+                btn.classList.add('font-medium', 'text-hsc-muted');
+            });
+            const activeBtn = document.getElementById(`tab-${tabKey}`);
+            if (activeBtn) {
+                activeBtn.classList.remove('font-medium', 'text-hsc-muted');
+                activeBtn.classList.add('font-semibold', 'bg-blue-50', 'text-hsc-blue', 'border-b-2', 'border-hsc-blue');
+            }
+
+            const dirControls = document.getElementById('directoryHeaderControls');
+            if (dirControls) {
+                dirControls.classList.toggle('hidden', tabKey !== 'rsc-tsc');
+                dirControls.classList.toggle('flex', tabKey === 'rsc-tsc');
+            }
+
+            const mainHeading = document.getElementById('pageMainHeading');
+            if (mainHeading) mainHeading.textContent = current.title;
+
+            const mainSubtitle = document.getElementById('pageMainSubtitle');
+            if (mainSubtitle) mainSubtitle.textContent = current.subtitle;
+
+            const bcSec = document.getElementById('breadcrumbSection');
+            if (bcSec) bcSec.textContent = current.section;
+
+            const bc = document.getElementById('breadcrumbCurrent');
+            if (bc) bc.textContent = current.title;
+        }
+
+        function toggleAccessibility() {
+            state.a11yEnabled = !state.a11yEnabled;
+            document.documentElement.classList.toggle('a11y-large', state.a11yEnabled);
+            document.body.classList.toggle('a11y-contrast', state.a11yEnabled);
+
+            const btnText = document.getElementById('a11yBtnText');
+            btnText.textContent = state.a11yEnabled ? 'Звичайна версія сайту' : 'Людям з порушеннями зору';
+            showToast(state.a11yEnabled ? 'Увімкнено версію для людей з порушеннями зору' : 'Увімкнено стандартний режим відображення');
+        }
+
+        function copyToClipboard(text, message) {
+            try {
+                const tempInput = document.createElement('textarea');
+                tempInput.value = text;
+                tempInput.style.position = 'fixed';
+                tempInput.style.left = '-9999px';
+                document.body.appendChild(tempInput);
+                tempInput.select();
+                document.execCommand('copy');
+                document.body.removeChild(tempInput);
+                showToast(message || `Скопійовано: ${text}`);
+            } catch (err) {
+                showToast(`Скопійовано: ${text}`);
+            }
+        }
+
+        function showToast(message) {
+            const container = document.getElementById('toastContainer');
+            const toast = document.createElement('div');
+            toast.className = 'pointer-events-auto flex items-center gap-2.5 bg-hsc-navy text-white text-xs sm:text-sm font-medium px-4 py-3 rounded-xl shadow-lg border border-white/15 transition-all duration-300';
+            toast.innerHTML = `
+                <i class="fa-solid fa-circle-check text-hsc-yellow"></i>
+                <span>${escapeHtml(message)}</span>
+            `;
+            container.appendChild(toast);
+
+            setTimeout(() => {
+                toast.style.opacity = '0';
+                toast.style.transform = 'translateY(8px)';
+                setTimeout(() => toast.remove(), 300);
+            }, 3200);
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            state.cars = loadCarsFromStorage();
+
+            const hashCars = decodeCarsFromHash();
+            if (hashCars && hashCars.length) {
+                state.cars = hashCars;
+                saveCarsToStorage();
+            }
+
+            populateTscSelect();
+            renderMyCarsList();
+            initRegionSelector();
+            applyFilters();
+            switchTopTab('my-auto-to');
+        });
+    </script>
+</body>
+</html>
